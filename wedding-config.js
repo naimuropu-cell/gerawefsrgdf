@@ -19,6 +19,7 @@ window.WEDDING_CONFIG = {
 
   copy: {
     bn: {
+      pageTitle: 'নাঈমুর ও নিঝুম — শুভ বিবাহ ও বৌভাত আমন্ত্রণ',
       vipPrefix: 'প্রিয়',
       heroKicker: 'ডাঃ মোঃ ইউসুব আলী ও নাজমা বেগমের পক্ষ থেকে',
       groomShort: 'নাঈমুর',
@@ -84,6 +85,7 @@ window.WEDDING_CONFIG = {
     },
 
     en: {
+      pageTitle: 'Naimur & Nijhum — Wedding Invitation',
       vipPrefix: 'Dear',
       heroKicker: 'With blessings of Dr. Md. Yousub Ali & Nazma Begum',
       groomShort: 'Naimur',

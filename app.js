@@ -113,6 +113,10 @@
     const lang = state.lang;
     const t = COPY[lang];
 
+    if (t.pageTitle) {
+      document.title = t.pageTitle;
+    }
+
     document.querySelectorAll('[data-i18n]').forEach((node) => {
       const key = node.getAttribute('data-i18n');
       if (t[key] !== undefined) node.textContent = t[key];
@@ -580,7 +584,7 @@
     const ics = [
       'BEGIN:VCALENDAR',
       'VERSION:2.0',
-      'PRODID:-//Pothe Pothe Invitation//BD//EN',
+      'PRODID:-//Naimur and Nijhum Wedding//BD//EN',
       'BEGIN:VEVENT',
       `UID:naimur-nijhum-${ev.id}-2026@wedding.bd`,
       'DTSTAMP:20261128T100000Z',
