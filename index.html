@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="bn" data-lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FAF6EE" />
+  <title>পথে পথে — নাঈমুর ও নিঝুম | Wedding Invitation (23–25 Dec 2026)</title>
+  <meta name="description" content="মোঃ নাঈমুর রহমান অপু ও নিঝুম ইসলামের শুভ বিবাহ ও বৌভাতের আনন্দযাত্রায় আপনাকে সাদর নিমন্ত্রণ — মোল্লা ও সিকদার পরিবার।" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2378172A' stroke='%23E2A42B' stroke-width='4'/%3E%3Cpath d='M32 15 C38 25 38 36 32 45 C26 36 26 25 32 15 Z' fill='%23E84A5F'/%3E%3Ccircle cx='32' cy='32' r='4.5' fill='%23FCE394'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Galada&family=Great+Vibes&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css?v=11" />
+</head>
+<body>
+  <!-- Minimal Floating Top-Right EN | বাংলা Pill -->
+  <header class="floating-top-bar">
+    <div class="lang-switch" role="group" aria-label="Language toggle">
+      <span class="lang-switch-thumb" aria-hidden="true"></span>
+      <button id="btnEn" class="lang-opt" type="button" aria-pressed="false">EN</button>
+      <button id="btnBn" class="lang-opt is-active" type="button" aria-pressed="true">বাংলা</button>
+    </div>
+  </header>
+
+  <!-- Floating Burgundy Audio Toggle Button -->
+  <button id="audioFab" class="audio-fab" type="button" aria-pressed="false" aria-label="Toggle wedding music" title="Toggle soft wedding music">
+    <span class="audio-wave-ring" aria-hidden="true"></span>
+    <svg id="svgSpeakerOn" class="speaker-svg is-hidden" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M11 5L6.5 8.8H3.5C2.95 8.8 2.5 9.25 2.5 9.8V14.2C2.5 14.75 2.95 15.2 3.5 15.2H6.5L11 19V5Z" fill="#FFFDF8"/>
+      <path d="M15.2 8.8C16.35 9.95 16.95 11.45 16.95 12.95C16.95 14.45 16.35 15.95 15.2 17.1" stroke="#FCE394" stroke-width="2" stroke-linecap="round"/>
+      <path d="M18.3 6.2C20.25 8.15 21.25 10.55 21.25 12.95C21.25 15.35 20.25 17.75 18.3 19.7" stroke="#FCE394" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <svg id="svgSpeakerOff" class="speaker-svg" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M11 5L6.5 8.8H3.5C2.95 8.8 2.5 9.25 2.5 9.8V14.2C2.5 14.75 2.95 15.2 3.5 15.2H6.5L11 19V5Z" fill="#FFFDF8" opacity="0.9"/>
+      <path d="M16 9.5L21 14.5M21 9.5L16 14.5" stroke="#FCE394" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+  </button>
+
+  <!-- ======================================================================
+       9-SCENE PER-SCENE ROADSIDE DIORAMA SCROLL STORY
+       ====================================================================== -->
+  <main id="storyCanvas" class="story-canvas">
+    <div class="paper-grain-overlay" aria-hidden="true"></div>
+    <div id="ambientPetals" class="ambient-petals" aria-hidden="true"></div>
+
+    <!-- ==================== SCENE 1: HERO VALLEY + ROAD 1 ==================== -->
+    <section id="scene1" class="diorama-scene scene-hero">
+      <div class="hero-art-stage">
+        <img src="./assets/scene1_valley.png" class="hero-valley-img" alt="Pastel bunting, misty valley lake and tea-garden hills" />
+        <div class="hero-copy-overlay">
+          <div id="vipGuestBanner" class="vip-guest-banner is-hidden" aria-live="polite"></div>
+          <p data-i18n="heroKicker" class="hero-kicker">দুই পরিবারের পক্ষ থেকে</p>
+          <h1 class="hero-couple-names">
+            <span data-i18n="groomShort" class="hero-name-line">নাঈমুর</span>
+            <span data-i18n="andConj" class="hero-conj">ও</span>
+            <span data-i18n="brideShort" class="hero-name-line">নিঝুম</span>
+          </h1>
+          <p data-i18n="heroInviteSub" class="hero-invite-sub">তাদের শুভ বিবাহ ও বৌভাতে আপনাকে সাদর নিমন্ত্রণ</p>
+
+          <div class="hero-date-plaque">
+            <p data-i18n="heroDateLine" class="hero-date-main">২৩ – ২৫ ডিসেম্বর ২০২৬</p>
+            <p data-i18n="heroVenueLine" class="hero-venue-sub">শিবালয় ও হরিরামপুর · মানিকগঞ্জ</p>
+          </div>
+
+          <button id="scrollStartBtn" class="hero-scroll-btn" type="button">
+            <span data-i18n="letsGoBtn">নিচে চলুন</span>
+            <span class="btn-arrow-down" aria-hidden="true">↓</span>
+          </button>
+        </div>
+      </div>
+      <!-- Per-Scene Road 1 -->
+      <div class="scene-road-mount" data-road-oncoming="none" data-road-mood="day"></div>
+    </section>
+
+    <!-- ==================== SCENE 2: BAMBOO BISMILLAH HOARDING + ROAD 2 (RICKSHAW) ==================== -->
+    <section id="scene2" class="diorama-scene scene-hoarding reveal-block">
+      <div class="hoarding-diorama">
+        <div id="hoardingCardMount" class="hoarding-card-mount"></div>
+        <img src="./assets/scene2_hills_bamboo.png" class="hoarding-hills-img" alt="Green meadow hills and cross-braced bamboo hoarding stilts" />
+      </div>
+      <!-- Per-Scene Road 2 -->
+      <div class="scene-road-mount" data-road-oncoming="rickshaw" data-road-mood="day"></div>
+    </section>
+
+    <!-- ==================== SCENE 3: TWO-WAY FAMILY SIGNPOST + ROAD 3 (CNG) ==================== -->
+    <section id="scene3" class="diorama-scene scene-families reveal-block">
+      <div class="editorial-heading">
+        <p data-i18n="famKicker" class="ed-kicker">দুই পরিবারের পরিচয়</p>
+        <h2 data-i18n="famTitle" class="ed-title">মোল্লা ও সিকদার পরিবার</h2>
+      </div>
+      <div id="signpostMount" class="signpost-diorama"></div>
+      <!-- Per-Scene Road 3 -->
+      <div class="scene-road-mount" data-road-oncoming="cng" data-road-mood="day"></div>
+    </section>
+
+    <!-- ==================== SCENE 4: GAYE HOLUD STALL + ROAD 4 (CYCLE) ==================== -->
+    <section id="scene4" class="diorama-scene scene-holud reveal-block">
+      <div class="editorial-heading">
+        <p data-i18n="schedKicker" class="ed-kicker">আনন্দের দিনগুলো</p>
+        <h2 data-i18n="schedTitle" class="ed-title">অনুষ্ঠানসূচি</h2>
+      </div>
+      <div id="holudStallMount" class="holud-diorama"></div>
+      <!-- Per-Scene Road 4 -->
+      <div class="scene-road-mount" data-road-oncoming="cycle" data-road-mood="day"></div>
+    </section>
+
+    <!-- ==================== SCENE 5: SHUBHO BIBAHO TRUCK-ART BACK + ROAD 5 ==================== -->
+    <section id="scene5" class="diorama-scene scene-biye reveal-block">
+      <div id="biyeTruckMount" class="biye-diorama"></div>
+      <!-- Per-Scene Road 5 -->
+      <div class="scene-road-mount" data-road-oncoming="none" data-road-mood="day"></div>
+    </section>
+
+    <!-- ==================== SCENE 6: BOU-BHAT PASSENGER COACH + ROAD 6 (CNG) ==================== -->
+    <section id="scene6" class="diorama-scene scene-boubhat reveal-block">
+      <div id="boubhatCoachMount" class="boubhat-diorama"></div>
+      <!-- Per-Scene Road 6 -->
+      <div class="scene-road-mount" data-road-oncoming="cng" data-road-mood="day"></div>
+    </section>
+
+    <!-- ==================== SCENE 7: ROADSIDE MILESTONE STONES + ROAD 7 (RICKSHAW) ==================== -->
+    <section id="scene7" class="diorama-scene scene-countdown reveal-block">
+      <div class="editorial-heading">
+        <p data-i18n="cdKicker" class="ed-kicker">শুভ বিবাহের ক্ষণগণনা</p>
+        <h2 data-i18n="cdTitle" class="ed-title">দিন গুনছি</h2>
+      </div>
+
+      <div class="milestone-diorama">
+        <div id="daySkylineMount" class="day-skyline" aria-hidden="true"></div>
+        <div class="km-stones-row" aria-label="Wedding countdown milestones">
+          <div class="km-stone km-stone-lg">
+            <div class="km-dome"><span data-i18n="lblDays">দিন</span></div>
+            <div class="km-body"><span id="kmDays" class="km-num">২৫</span></div>
+          </div>
+          <div class="km-stone km-stone-md">
+            <div class="km-dome"><span data-i18n="lblHours">ঘণ্টা</span></div>
+            <div class="km-body"><span id="kmHours" class="km-num">১৮</span></div>
+          </div>
+          <div class="km-stone km-stone-sm">
+            <div class="km-dome"><span data-i18n="lblMins">মিনিট</span></div>
+            <div class="km-body"><span id="kmMins" class="km-num">৪০</span></div>
+          </div>
+          <div class="km-stone km-stone-xs">
+            <div class="km-dome"><span data-i18n="lblSecs">সেকেন্ড</span></div>
+            <div class="km-body"><span id="kmSecs" class="km-num">১২</span></div>
+          </div>
+        </div>
+      </div>
+      <!-- Per-Scene Road 7 -->
+      <div class="scene-road-mount" data-road-oncoming="rickshaw" data-road-mood="day"></div>
+    </section>
+
+    <!-- ==================== SCENE 8: GREEN HIGHWAY GANTRY + TWILIGHT SKYLINE + ROAD 8 ==================== -->
+    <section id="scene8" class="diorama-scene scene-gantry reveal-block">
+      <p data-i18n="gantrySummary" class="gantry-top-note">গায়ে হলুদ (২৩ ডিসেম্বর) ও বৌভাত (২৫ ডিসেম্বর ২০২৬)</p>
+
+      <div class="gantry-diorama">
+        <div id="highwayGantryMount" class="gantry-card-wrap"></div>
+        <img src="./assets/scene8_twilight_dhaka.png" class="twilight-city-img" alt="Twilight mosque domes and evening horizon" />
+      </div>
+
+      <!-- Per-Scene Road 8 -->
+      <div class="scene-road-mount" data-road-oncoming="cng" data-road-mood="night"></div>
+    </section>
+
+    <!-- ==================== SCENE 9: STARLIT NIGHT FINALE + HANGING PLAQUE ==================== -->
+    <section id="scene9" class="diorama-scene scene-finale">
+      <div class="finale-stage-wrap">
+        <img src="./assets/scene9_finale_couple.png" class="finale-couple-img" alt="Starry moonlit wedding reception with parked bridal car and couple" />
+      </div>
+
+      <div class="finale-plaque-wrap reveal-block">
+        <div id="finalePlaqueMount" class="finale-plaque-box"></div>
+
+        <div class="finale-cta-group">
+          <button id="savePassBtn" class="finale-rsvp-cta" type="button">
+            <span aria-hidden="true">📥</span>
+            <span id="savePassBtnLabel" data-i18n="savePassBtn">আমন্ত্রণ কার্ড সেভ করুন</span>
+          </button>
+        </div>
+
+        <footer class="finale-credits">
+          <p data-i18n="closingLove" class="credits-family">ভালোবাসান্তে, মোল্লা ও সিকদার পরিবার</p>
+          <p class="credits-ornament" aria-hidden="true">─── ❖ ───</p>
+          <button id="backToTopBtn" type="button" class="back-top-link" data-i18n="backToTop">↑ শুরুতে ফিরে যান</button>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       CALENDAR MODAL (.ICS + GOOGLE CALENDAR)
+       ====================================================================== -->
+  <div id="calModal" class="modal-overlay is-hidden" role="dialog" aria-modal="true" aria-labelledby="calTitle">
+    <div class="folk-modal-card">
+      <button id="closeCalBtn" class="modal-x" type="button" aria-label="Close">&times;</button>
+      <div class="modal-top-bar" aria-hidden="true"></div>
+      <h3 id="calTitle" data-i18n="calModalTitle" class="modal-heading">ক্যালেন্ডারে যোগ করুন</h3>
+      <p id="calEventSub" class="modal-sub"></p>
+      <div class="modal-btn-stack">
+        <button id="dlIcsBtn" class="m-btn m-btn-primary" type="button">
+          <span aria-hidden="true">📅</span>
+          <span data-i18n="dlIcsBtn">.ICS ফাইল ডাউনলোড (Apple / Outlook)</span>
+        </button>
+        <a id="gcalLink" class="m-btn m-btn-indigo" href="#" target="_blank" rel="noopener noreferrer">
+          <span aria-hidden="true">🗓️</span>
+          <span data-i18n="gcalBtn">গুগল ক্যালেন্ডারে খুলুন</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="./wedding-config.js?v=8"></script>
+  <script src="./artwork.js?v=8"></script>
+  <script src="./audio.js?v=8"></script>
+  <script src="./app.js?v=8"></script>
+</body>
+</html>
