@@ -20,7 +20,7 @@ window.WEDDING_CONFIG = {
   copy: {
     bn: {
       vipPrefix: 'প্রিয়',
-      heroKicker: 'ডাঃ ইউসুফ আলী ও নাজমা বেগমের পক্ষ থেকে',
+      heroKicker: 'ডাঃ মোঃ ইউসুব আলী ও নাজমা বেগমের পক্ষ থেকে',
       groomShort: 'নাঈমুর',
       andConj: 'ও',
       brideShort: 'নিঝুম',
@@ -35,14 +35,14 @@ window.WEDDING_CONFIG = {
       inviteKicker: 'আন্তরিক নিমন্ত্রণ',
       inviteHeading: 'সাদর নিমন্ত্রণ',
       inviteBody: 'মহান আল্লাহর অশেষ রহমতে আমাদের জ্যেষ্ঠ পুত্র মোঃ নাঈমুর রহমান অপুর সাথে নিঝুম ইসলামের শুভ বিবাহ ও বৌভাত উপলক্ষে আয়োজিত আনন্দ উৎসবে আপনার ও আপনার পরিবারের সদয় উপস্থিতি ও দোয়া আমাদের একান্ত কাম্য।',
-      inviteSignoff: 'ডাঃ ইউসুফ আলী ও নাজমা বেগম',
+      inviteSignoff: 'ডাঃ মোঃ ইউসুব আলী ও নাজমা বেগম',
 
       famKicker: 'দুই পরিবারের পরিচয়',
       famTitle: 'মোল্লা ও সিকদার পরিবার',
       famAria: 'বর ও কনের পরিবারের পরিচয়',
       groomTag: 'বর · মোল্লা পরিবার',
       groomName: 'মোঃ নাঈমুর রহমান অপু',
-      groomParents1: 'ডাঃ ইউসুফ আলী ও নাজমা বেগমের',
+      groomParents1: 'ডাঃ মোঃ ইউসুব আলী মোল্লা ও নাজমা বেগমের',
       groomParents2: 'জ্যেষ্ঠ পুত্র',
       brideTag: 'কনে · সিকদার পরিবার',
       brideName: 'নিঝুম ইসলাম',
@@ -75,7 +75,7 @@ window.WEDDING_CONFIG = {
       dateCityShort: '২৩ – ২৫ ডিসেম্বর ২০২৬ · মানিকগঞ্জ',
       savePassBtn: 'আমন্ত্রণ কার্ড সেভ করুন',
       passSavedBtn: 'আমন্ত্রণ কার্ড সেভ হয়েছে ✓',
-      closingLove: 'শুভেচ্ছান্তে, ডাঃ ইউসুফ আলী ও নাজমা বেগম',
+      closingLove: 'শুভেচ্ছান্তে, ডাঃ মোঃ ইউসুব আলী ও নাজমা বেগম',
       backToTop: '↑ শুরুতে ফিরে যান',
 
       calModalTitle: 'ক্যালেন্ডারে যোগ করুন',
@@ -85,7 +85,7 @@ window.WEDDING_CONFIG = {
 
     en: {
       vipPrefix: 'Dear',
-      heroKicker: 'With blessings of Dr. Yousub Ali & Nazma Begum',
+      heroKicker: 'With blessings of Dr. Md. Yousub Ali & Nazma Begum',
       groomShort: 'Naimur',
       andConj: '&',
       brideShort: 'Nijhum',
@@ -100,14 +100,14 @@ window.WEDDING_CONFIG = {
       inviteKicker: 'A HEARTFELT INVITATION',
       inviteHeading: 'Warm Invitation',
       inviteBody: 'By the grace of Almighty Allah, we joyfully invite you and your family to share in our happiness and bless our eldest son Md. Naimur Rahman Opu and Nijhum Islam on the joyous occasion of their Wedding and Walima celebrations.',
-      inviteSignoff: 'Dr. Yousub Ali & Nazma Begum',
+      inviteSignoff: 'Dr. Md. Yousub Ali & Nazma Begum',
 
       famKicker: 'MEET BOTH FAMILIES',
       famTitle: 'Mollah & Sikder Families',
       famAria: 'Groom and Bride family introduction',
       groomTag: 'THE GROOM · MOLLAH FAMILY',
       groomName: 'Md. Naimur Rahman Opu',
-      groomParents1: 'Eldest Son of Dr. Yousub Ali',
+      groomParents1: 'Eldest Son of Dr. Md. Yousub Ali Mollah',
       groomParents2: '& Nazma Begum',
       brideTag: 'THE BRIDE · SIKDER FAMILY',
       brideName: 'Nijhum Islam',
@@ -140,7 +140,7 @@ window.WEDDING_CONFIG = {
       dateCityShort: '23 – 25 December 2026 · Manikganj',
       savePassBtn: 'Save Invitation Card',
       passSavedBtn: 'Invitation Card Saved ✓',
-      closingLove: 'Warm regards, Dr. Yousub Ali & Nazma Begum',
+      closingLove: 'Warm regards, Dr. Md. Yousub Ali & Nazma Begum',
       backToTop: '↑ Back to Top',
 
       calModalTitle: 'Add to Calendar',

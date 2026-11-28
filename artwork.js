@@ -167,7 +167,7 @@
           <polygon points="25,63 54,19 316,19 306,63 316,107 54,107" fill="none" stroke="#F7DF94" stroke-width="1.2" stroke-dasharray="5 2.5"/>
           <text x="184" y="37" text-anchor="middle" fill="#F7DF94" font-family="${bodyFont}" font-size="10.8" font-weight="700">${esc(copy.groomTag)}</text>
           <text x="184" y="64" text-anchor="middle" fill="#FFFFFF" font-family="${titleFont}" font-size="${groomFontSize}" font-weight="700">${esc(copy.groomName)}</text>
-          <text x="184" y="85" text-anchor="middle" fill="#E8F6EE" font-family="${bodyFont}" font-size="11.2" font-weight="600">${esc(copy.groomParents1)}</text>
+          <text x="184" y="85" text-anchor="middle" fill="#E8F6EE" font-family="${bodyFont}" font-size="${copy.groomParents1.length > 34 ? '10.5' : '11.2'}" font-weight="600">${esc(copy.groomParents1)}</text>
           <text x="184" y="101" text-anchor="middle" fill="#E8F6EE" font-family="${bodyFont}" font-size="11.2" font-weight="600">${esc(copy.groomParents2)}</text>
         </g>
 
