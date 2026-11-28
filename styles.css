@@ -777,8 +777,9 @@ html[data-lang="en"] .holud-title {
 
 .truck-plank {
   position: absolute;
-  left: 20%;
-  right: 20%;
+  left: 22.5%;
+  right: 22.5%;
+  padding: 0 4px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -789,13 +790,13 @@ html[data-lang="en"] .holud-title {
 .plank-title {
   top: 25.4%;
   height: 8.8%;
-  left: 23%;
-  right: 23%;
+  left: 27%;
+  right: 27%;
 }
 
 .biye-script-text {
   font-family: var(--font-bn-script);
-  font-size: clamp(22px, 6.4vw, 28px);
+  font-size: clamp(21px, 6vw, 26px);
   color: #78172A;
   line-height: 1.05;
   white-space: nowrap;
@@ -803,22 +804,25 @@ html[data-lang="en"] .holud-title {
 
 html[data-lang="en"] .biye-script-text {
   font-family: var(--font-en-script);
-  font-size: clamp(21px, 6.1vw, 26px);
+  font-size: clamp(20px, 5.6vw, 24.5px);
 }
 
 .plank-sub {
   top: 35.8%;
   height: 6.2%;
-  left: 16%;
-  right: 16%;
 }
 
 .biye-sub-text {
   font-family: var(--font-bn-serif);
-  font-size: clamp(9.2px, 2.55vw, 11px);
+  font-size: clamp(8.8px, 2.35vw, 10.2px);
   font-weight: 600;
   color: #381319;
   line-height: 1.15;
+}
+
+html[data-lang="en"] .biye-sub-text {
+  font-family: var(--font-en-serif);
+  font-size: clamp(8.4px, 2.2vw, 9.6px);
 }
 
 .plank-date {
@@ -848,26 +852,26 @@ html[data-lang="en"] .biye-script-text {
 .plank-venue {
   top: 62.6%;
   height: 10%;
-  left: 19%;
-  right: 19%;
+  left: 22.5%;
+  right: 22.5%;
 }
 
 .biye-venue-main {
   font-family: var(--font-bn-serif);
-  font-size: clamp(14px, 4.1vw, 17.5px);
+  font-size: clamp(13.5px, 3.9vw, 16.5px);
   font-weight: 700;
   color: #FFFFFF;
-  line-height: 1.18;
+  line-height: 1.16;
 }
 
 .biye-venue-sub {
-  font-size: clamp(9.5px, 2.65vw, 11.2px);
+  font-size: clamp(9px, 2.45vw, 10.6px);
   color: #E8F6EE;
-  line-height: 1.18;
+  line-height: 1.16;
 }
 
 html[data-lang="en"] .biye-venue-sub {
-  font-size: clamp(8.3px, 2.3vw, 9.8px);
+  font-size: clamp(8px, 2.15vw, 9.3px);
 }
 
 .truck-plate-overlay {

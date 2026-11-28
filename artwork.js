@@ -333,7 +333,7 @@
           <text x="180" y="130" text-anchor="middle" fill="#DEF2E6" font-family="var(--font-bn-sans)" font-size="12">${esc(copy.venueLine2)}</text>
 
           <rect x="34" y="185" width="292" height="32" rx="6" fill="#F7D14C" stroke="#6B500E" stroke-width="1.6"/>
-          <text x="180" y="205" text-anchor="middle" fill="#2A1F06" font-family="var(--font-bn-sans)" font-size="11.2" font-weight="700">${esc(copy.parkingNote)}</text>
+          <text x="180" y="205" text-anchor="middle" fill="#2A1F06" font-family="var(--font-bn-sans)" font-size="${copy.parkingNote.length > 42 ? '9.6' : '11.2'}" font-weight="700">${esc(copy.parkingNote)}</text>
         </svg>
 
         <div class="gantry-actions-pos">
